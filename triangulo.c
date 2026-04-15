@@ -26,5 +26,5 @@ void main(int argc, char *argv[])
         printf("\n");
     }
 
-    printf("Criado por [SEU NOME]");
+    printf("Criado por Thiago Bonfanti");
 }
